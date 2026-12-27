@@ -1,0 +1,21 @@
+{
+  "name": "naiwa-pharma-app",
+  "version": "1.0.0",
+  "description": "奶蛙药理 · 2026 药理学分章背诵与真题刷题独立原生 App",
+  "private": true,
+  "scripts": {
+    "cap:init-android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "preview": "python start_app.py"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/haptics": "^6.0.1",
+    "@capacitor/status-bar": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

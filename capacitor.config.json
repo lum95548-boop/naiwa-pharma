@@ -1,0 +1,16 @@
+{
+  "appId": "com.naiwa.pharma",
+  "appName": "奶蛙药理",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#F6FBF9"
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#F6FBF9"
+    }
+  }
+}
